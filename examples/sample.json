@@ -1,0 +1,15 @@
+{
+  "alcohol": 12.34,
+  "malic_acid": 2.45,
+  "ash": 2.46,
+  "alcalinity_of_ash": 21.0,
+  "magnesium": 98.0,
+  "total_phenols": 2.56,
+  "flavanoids": 2.11,
+  "nonflavanoid_phenols": 0.34,
+  "proanthocyanins": 1.31,
+  "color_intensity": 2.8,
+  "hue": 0.8,
+  "od280/od315_of_diluted_wines": 3.38,
+  "proline": 438.0
+}
