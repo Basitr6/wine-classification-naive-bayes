@@ -1,3 +1,7 @@
+![Wine cultivar classification](docs/cover.svg)
+
+[![Project checks](https://github.com/Basitr6/wine-classification-naive-bayes/actions/workflows/project-checks.yml/badge.svg)](https://github.com/Basitr6/wine-classification-naive-bayes/actions/workflows/project-checks.yml) · [Portfolio](https://basitrehman.tech/) · [GitHub profile](https://github.com/Basitr6)
+
 # Wine cultivar classification
 
 Can 13 chemical measurements distinguish three grape cultivars? Gaussian Naive Bayes classified all 35 test samples correctly, but accuracy averaged **97.09% across five validation folds**. The difference illustrates how much a small test set can affect the headline score.
@@ -28,6 +32,10 @@ python -m jupyterlab wine_classification.ipynb
 ```
 
 The example is reserved row 102 and should print `Cultivar 2`. Copy the JSON file and replace its values with measurements in the original dataset units. Keep all 13 keys. Each invocation fits the same training split using the bundled dataset. The notebook also runs independently in Google Colab.
+
+## Automated checks
+
+Run `python verify_project.py` after installing the requirements. It checks the sample prediction, reordered keys, missing or extra fields and non-finite input.
 
 ## Where the model can fail
 
